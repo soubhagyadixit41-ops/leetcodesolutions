@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0042-trapping-rain-water) |
+| [0084-largest-rectangle-in-histogram](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0239-sliding-window-maximum](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0239-sliding-window-maximum) |
 ## Queue
 |  |
@@ -25,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Range Minimum/Maximum Query
 |  |
 | ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0239-sliding-window-maximum](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0239-sliding-window-maximum) |
 ## Two Pointers
 |  |
@@ -38,8 +40,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0042-trapping-rain-water) |
+| [0084-largest-rectangle-in-histogram](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0084-largest-rectangle-in-histogram) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0042-trapping-rain-water) |
+| [0084-largest-rectangle-in-histogram](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0084-largest-rectangle-in-histogram) |
 <!---LeetCode Topics End-->
