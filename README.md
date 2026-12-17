@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0334-increasing-triplet-subsequence](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0334-increasing-triplet-subsequence) |
 | [0739-daily-temperatures](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0739-daily-temperatures) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1431-kids-with-the-greatest-number-of-candies) |
+| [1679-max-number-of-k-sum-pairs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1679-max-number-of-k-sum-pairs) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 | [3314-construct-the-minimum-bitwise-array-i](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3314-construct-the-minimum-bitwise-array-i) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0042-trapping-rain-water) |
 | [0345-reverse-vowels-of-a-string](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0392-is-subsequence) |
+| [1679-max-number-of-k-sum-pairs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1768-merge-strings-alternately](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1768-merge-strings-alternately) |
 ## Dynamic Programming
 |  |
@@ -88,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [1679-max-number-of-k-sum-pairs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1679-max-number-of-k-sum-pairs) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 ## Greedy
 |  |
@@ -121,4 +124,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0334-increasing-triplet-subsequence](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0334-increasing-triplet-subsequence) |
+## Sorting
+|  |
+| ------- |
+| [1679-max-number-of-k-sum-pairs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1679-max-number-of-k-sum-pairs) |
 <!---LeetCode Topics End-->
