@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0085-maximal-rectangle](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0085-maximal-rectangle) |
 | [0239-sliding-window-maximum](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0239-sliding-window-maximum) |
 | [0739-daily-temperatures](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0739-daily-temperatures) |
+| [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 | [3314-construct-the-minimum-bitwise-array-i](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3314-construct-the-minimum-bitwise-array-i) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Queue
@@ -78,4 +79,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0901-online-stock-span](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0901-online-stock-span) |
+## Hash Table
+|  |
+| ------- |
+| [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
+## Greedy
+|  |
+| ------- |
+| [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
+## Counting
+|  |
+| ------- |
+| [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 <!---LeetCode Topics End-->
