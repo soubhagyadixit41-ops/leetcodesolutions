@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1679-max-number-of-k-sum-pairs) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2215-find-the-difference-of-two-arrays) |
+| [2352-equal-row-and-column-pairs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2352-equal-row-and-column-pairs) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 | [3314-construct-the-minimum-bitwise-array-i](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3314-construct-the-minimum-bitwise-array-i) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
@@ -77,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0085-maximal-rectangle](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0085-maximal-rectangle) |
+| [2352-equal-row-and-column-pairs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2352-equal-row-and-column-pairs) |
 ## Enumeration
 |  |
 | ------- |
@@ -98,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1679-max-number-of-k-sum-pairs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1679-max-number-of-k-sum-pairs) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2215-find-the-difference-of-two-arrays) |
+| [2352-equal-row-and-column-pairs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2352-equal-row-and-column-pairs) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 ## Greedy
 |  |
@@ -143,4 +146,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Simulation
+|  |
+| ------- |
+| [2352-equal-row-and-column-pairs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2352-equal-row-and-column-pairs) |
 <!---LeetCode Topics End-->
