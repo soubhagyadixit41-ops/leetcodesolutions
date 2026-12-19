@@ -174,4 +174,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0394-decode-string](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0394-decode-string) |
+## Tree
+|  |
+| ------- |
+| [0872-leaf-similar-trees](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0872-leaf-similar-trees) |
+## Depth-First Search
+|  |
+| ------- |
+| [0872-leaf-similar-trees](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0872-leaf-similar-trees) |
+## Binary Tree
+|  |
+| ------- |
+| [0872-leaf-similar-trees](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0872-leaf-similar-trees) |
 <!---LeetCode Topics End-->
