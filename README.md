@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0085-maximal-rectangle](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0085-maximal-rectangle) |
 | [0239-sliding-window-maximum](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0239-sliding-window-maximum) |
 | [0334-increasing-triplet-subsequence](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0334-increasing-triplet-subsequence) |
+| [0399-evaluate-division](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0399-evaluate-division) |
 | [0739-daily-temperatures](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0739-daily-temperatures) |
 | [1207-unique-number-of-occurrences](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1207-unique-number-of-occurrences) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1431-kids-with-the-greatest-number-of-candies) |
@@ -131,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0345-reverse-vowels-of-a-string](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0392-is-subsequence) |
 | [0394-decode-string](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0394-decode-string) |
+| [0399-evaluate-division](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0399-evaluate-division) |
 | [0649-dota2-senate](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0649-dota2-senate) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1657-determine-if-two-strings-are-close](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1657-determine-if-two-strings-are-close) |
@@ -185,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0399-evaluate-division](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0399-evaluate-division) |
 | [0437-path-sum-iii](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0437-path-sum-iii) |
 | [0841-keys-and-rooms](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0841-keys-and-rooms) |
 | [0872-leaf-similar-trees](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0872-leaf-similar-trees) |
@@ -201,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0399-evaluate-division](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0399-evaluate-division) |
 | [0841-keys-and-rooms](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0841-keys-and-rooms) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
@@ -211,6 +215,23 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [0399-evaluate-division](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0399-evaluate-division) |
 | [0841-keys-and-rooms](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0841-keys-and-rooms) |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
+## Union-Find
+|  |
+| ------- |
+| [0399-evaluate-division](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0399-evaluate-division) |
+## Shortest Path
+|  |
+| ------- |
+| [0399-evaluate-division](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0399-evaluate-division) |
+## Bellman–Ford Algorithm
+|  |
+| ------- |
+| [0399-evaluate-division](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0399-evaluate-division) |
+## Floyd–Warshall Algorithm
+|  |
+| ------- |
+| [0399-evaluate-division](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0399-evaluate-division) |
 <!---LeetCode Topics End-->
