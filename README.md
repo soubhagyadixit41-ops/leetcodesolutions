@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1679-max-number-of-k-sum-pairs) |
+| [1926-nearest-exit-from-entrance-in-maze](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2104-sum-of-subarray-ranges) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2215-find-the-difference-of-two-arrays) |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0085-maximal-rectangle](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0085-maximal-rectangle) |
+| [1926-nearest-exit-from-entrance-in-maze](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 | [2352-equal-row-and-column-pairs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2352-equal-row-and-column-pairs) |
 ## Enumeration
 |  |
@@ -211,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0841-keys-and-rooms](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0841-keys-and-rooms) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
+| [1926-nearest-exit-from-entrance-in-maze](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 ## DP on Trees
 |  |
 | ------- |
