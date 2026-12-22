@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0334-increasing-triplet-subsequence](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0334-increasing-triplet-subsequence) |
 | [0399-evaluate-division](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0399-evaluate-division) |
 | [0435-non-overlapping-intervals](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0435-non-overlapping-intervals) |
+| [0485-max-consecutive-ones](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0485-max-consecutive-ones) |
 | [0739-daily-temperatures](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0739-daily-temperatures) |
 | [1207-unique-number-of-occurrences](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1207-unique-number-of-occurrences) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
