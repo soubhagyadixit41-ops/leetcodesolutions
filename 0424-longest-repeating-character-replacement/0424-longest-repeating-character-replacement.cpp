@@ -8,17 +8,16 @@ public:
             mpp[s[r]]++;
             maxfreq = max(maxfreq,mpp[s[r]]);
             int change = r-l+1-maxfreq;
-            if(change>k){
+            while(change>k && l <= r){
                 mpp[s[l]]--;
                 l++;
+                maxfreq = 0;
+                for(auto it : mpp){
+                    maxfreq = max(maxfreq,it.second);
+                }
+                change = r-l+1-maxfreq;
             }
-            maxfreq = 0;
-            for(auto it : mpp){
-                maxfreq = max(maxfreq,it.second);
-            }
-            if(r-l+1-maxfreq <= k){
-                maxlen = max(maxlen , r-l+1);
-            }
+            maxlen = max(maxlen , r-l+1);
             r++;
         }
         return maxlen;
