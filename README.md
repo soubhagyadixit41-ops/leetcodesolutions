@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0090-subsets-ii](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0090-subsets-ii) |
 | [0152-maximum-product-subarray](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0152-maximum-product-subarray) |
 | [0239-sliding-window-maximum](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0239-sliding-window-maximum) |
+| [0283-move-zeroes](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0283-move-zeroes) |
 | [0334-increasing-triplet-subsequence](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0334-increasing-triplet-subsequence) |
 | [0399-evaluate-division](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0399-evaluate-division) |
 | [0435-non-overlapping-intervals](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0435-non-overlapping-intervals) |
@@ -96,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0042-trapping-rain-water) |
+| [0283-move-zeroes](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0283-move-zeroes) |
 | [0345-reverse-vowels-of-a-string](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0392-is-subsequence) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1679-max-number-of-k-sum-pairs) |
