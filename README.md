@@ -218,6 +218,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0319-bulb-switcher) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1137-n-th-tribonacci-number](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1137-n-th-tribonacci-number) |
 | [1248-count-number-of-nice-subarrays](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1248-count-number-of-nice-subarrays) |
@@ -354,4 +355,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1793-maximum-score-of-a-good-subarray](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1793-maximum-score-of-a-good-subarray) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
