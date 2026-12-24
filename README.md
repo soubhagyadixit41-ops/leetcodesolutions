@@ -191,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1657-determine-if-two-strings-are-close](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1657-determine-if-two-strings-are-close) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1679-max-number-of-k-sum-pairs) |
+| [1935-maximum-number-of-words-you-can-type](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1935-maximum-number-of-words-you-can-type) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2262-total-appeal-of-a-string](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2262-total-appeal-of-a-string) |
 | [2336-smallest-number-in-infinite-set](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2336-smallest-number-in-infinite-set) |
@@ -230,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1657-determine-if-two-strings-are-close](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1657-determine-if-two-strings-are-close) |
 | [1768-merge-strings-alternately](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1768-merge-strings-alternately) |
+| [1935-maximum-number-of-words-you-can-type](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1935-maximum-number-of-words-you-can-type) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2262-total-appeal-of-a-string](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2262-total-appeal-of-a-string) |
 | [2381-shifting-letters-ii](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2381-shifting-letters-ii) |
