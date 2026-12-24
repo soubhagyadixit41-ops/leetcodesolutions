@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2381-shifting-letters-ii](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2381-shifting-letters-ii) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 | [3314-construct-the-minimum-bitwise-array-i](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3314-construct-the-minimum-bitwise-array-i) |
+| [3355-zero-array-transformation-i](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3355-zero-array-transformation-i) |
 | [3381-maximum-subarray-sum-with-length-divisible-by-k](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3381-maximum-subarray-sum-with-length-divisible-by-k) |
 | [3477-fruits-into-baskets-ii](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3477-fruits-into-baskets-ii) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
@@ -257,6 +258,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1248-count-number-of-nice-subarrays](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1248-count-number-of-nice-subarrays) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [2381-shifting-letters-ii](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2381-shifting-letters-ii) |
+| [3355-zero-array-transformation-i](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3355-zero-array-transformation-i) |
 | [3381-maximum-subarray-sum-with-length-divisible-by-k](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3381-maximum-subarray-sum-with-length-divisible-by-k) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Li Chao Tree
