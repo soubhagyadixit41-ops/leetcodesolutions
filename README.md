@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0992-subarrays-with-k-different-integers](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0992-subarrays-with-k-different-integers) |
 | [1004-max-consecutive-ones-iii](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1004-max-consecutive-ones-iii) |
 | [1031-maximum-sum-of-two-non-overlapping-subarrays](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1031-maximum-sum-of-two-non-overlapping-subarrays) |
+| [1094-car-pooling](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1094-car-pooling) |
 | [1109-corporate-flight-bookings](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1109-corporate-flight-bookings) |
 | [1191-k-concatenation-maximum-sum](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1191-k-concatenation-maximum-sum) |
 | [1207-unique-number-of-occurrences](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1207-unique-number-of-occurrences) |
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0239-sliding-window-maximum) |
+| [1094-car-pooling](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1094-car-pooling) |
 | [2336-smallest-number-in-infinite-set](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2336-smallest-number-in-infinite-set) |
 ## Monotonic Queue
 |  |
@@ -241,6 +243,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0435-non-overlapping-intervals](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0435-non-overlapping-intervals) |
+| [1094-car-pooling](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1094-car-pooling) |
 | [1657-determine-if-two-strings-are-close](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1657-determine-if-two-strings-are-close) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1679-max-number-of-k-sum-pairs) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -249,6 +252,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0930-binary-subarrays-with-sum](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0930-binary-subarrays-with-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1004-max-consecutive-ones-iii) |
+| [1094-car-pooling](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1094-car-pooling) |
 | [1109-corporate-flight-bookings](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1109-corporate-flight-bookings) |
 | [1248-count-number-of-nice-subarrays](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1248-count-number-of-nice-subarrays) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
@@ -262,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [1094-car-pooling](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1094-car-pooling) |
 | [2352-equal-row-and-column-pairs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2352-equal-row-and-column-pairs) |
 | [2390-removing-stars-from-a-string](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2390-removing-stars-from-a-string) |
 | [3477-fruits-into-baskets-ii](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3477-fruits-into-baskets-ii) |
