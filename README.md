@@ -164,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0090-subsets-ii) |
 | [0260-single-number-iii](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0260-single-number-iii) |
+| [0672-bulb-switcher-ii](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0672-bulb-switcher-ii) |
 | [3314-construct-the-minimum-bitwise-array-i](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3314-construct-the-minimum-bitwise-array-i) |
 ## Design
 |  |
@@ -241,6 +242,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0672-bulb-switcher-ii) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1137-n-th-tribonacci-number](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1137-n-th-tribonacci-number) |
 | [1248-count-number-of-nice-subarrays](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1248-count-number-of-nice-subarrays) |
@@ -306,6 +308,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0399-evaluate-division](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0399-evaluate-division) |
 | [0437-path-sum-iii](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0437-path-sum-iii) |
+| [0672-bulb-switcher-ii](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0672-bulb-switcher-ii) |
 | [0841-keys-and-rooms](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0841-keys-and-rooms) |
 | [0872-leaf-similar-trees](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0872-leaf-similar-trees) |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
@@ -322,6 +325,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0399-evaluate-division](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0399-evaluate-division) |
+| [0672-bulb-switcher-ii](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0672-bulb-switcher-ii) |
 | [0841-keys-and-rooms](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0841-keys-and-rooms) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
