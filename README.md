@@ -114,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0053-maximum-subarray) |
 | [0085-maximal-rectangle](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0085-maximal-rectangle) |
+| [0131-palindrome-partitioning](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0131-palindrome-partitioning) |
 | [0152-maximum-product-subarray](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0152-maximum-product-subarray) |
 | [0392-is-subsequence](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0392-is-subsequence) |
 | [0435-non-overlapping-intervals](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0435-non-overlapping-intervals) |
@@ -228,6 +229,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0022-generate-parentheses) |
 | [0076-minimum-window-substring](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0076-minimum-window-substring) |
 | [0079-word-search](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0079-word-search) |
+| [0131-palindrome-partitioning](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0131-palindrome-partitioning) |
 | [0345-reverse-vowels-of-a-string](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0392-is-subsequence) |
 | [0394-decode-string](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0394-decode-string) |
@@ -411,6 +413,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0090-subsets-ii) |
+| [0131-palindrome-partitioning](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0131-palindrome-partitioning) |
 ## Bracket Sequences
 |  |
 | ------- |
