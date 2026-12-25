@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0053-maximum-subarray) |
 | [0057-insert-interval](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0057-insert-interval) |
 | [0078-subsets](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0079-word-search) |
 | [0084-largest-rectangle-in-histogram](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0085-maximal-rectangle) |
 | [0090-subsets-ii](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0090-subsets-ii) |
@@ -151,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0079-word-search](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0079-word-search) |
 | [0085-maximal-rectangle](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0085-maximal-rectangle) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 | [2352-equal-row-and-column-pairs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2352-equal-row-and-column-pairs) |
@@ -224,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0022-generate-parentheses) |
 | [0076-minimum-window-substring](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0076-minimum-window-substring) |
+| [0079-word-search](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0079-word-search) |
 | [0345-reverse-vowels-of-a-string](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0392-is-subsequence) |
 | [0394-decode-string](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0394-decode-string) |
@@ -308,6 +311,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0079-word-search) |
 | [0399-evaluate-division](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0399-evaluate-division) |
 | [0437-path-sum-iii](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0437-path-sum-iii) |
 | [0672-bulb-switcher-ii](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0672-bulb-switcher-ii) |
@@ -403,6 +407,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0040-combination-sum-ii) |
 | [0078-subsets](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0090-subsets-ii) |
 ## Bracket Sequences
 |  |
