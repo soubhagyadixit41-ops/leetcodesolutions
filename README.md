@@ -182,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0017-letter-combinations-of-a-phone-number](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0076-minimum-window-substring](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0076-minimum-window-substring) |
 | [0424-longest-repeating-character-replacement](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0424-longest-repeating-character-replacement) |
 | [0904-fruit-into-baskets](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0904-fruit-into-baskets) |
@@ -220,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0017-letter-combinations-of-a-phone-number](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0022-generate-parentheses) |
 | [0076-minimum-window-substring](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0076-minimum-window-substring) |
 | [0345-reverse-vowels-of-a-string](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0345-reverse-vowels-of-a-string) |
@@ -396,6 +398,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0017-letter-combinations-of-a-phone-number](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0022-generate-parentheses) |
 | [0039-combination-sum](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0040-combination-sum-ii) |
