@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0435-non-overlapping-intervals](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0435-non-overlapping-intervals) |
 | [0485-max-consecutive-ones](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0485-max-consecutive-ones) |
 | [0739-daily-temperatures](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0739-daily-temperatures) |
+| [0853-car-fleet](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0853-car-fleet) |
 | [0904-fruit-into-baskets](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0904-fruit-into-baskets) |
 | [0918-maximum-sum-circular-subarray](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0918-maximum-sum-circular-subarray) |
 | [0930-binary-subarrays-with-sum](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0930-binary-subarrays-with-sum) |
@@ -140,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0232-implement-queue-using-stacks](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0232-implement-queue-using-stacks) |
 | [0394-decode-string](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0394-decode-string) |
 | [0739-daily-temperatures](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0739-daily-temperatures) |
+| [0853-car-fleet](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0853-car-fleet) |
 | [0901-online-stock-span](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0901-online-stock-span) |
 | [1793-maximum-score-of-a-good-subarray](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1793-maximum-score-of-a-good-subarray) |
 | [2104-sum-of-subarray-ranges](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2104-sum-of-subarray-ranges) |
@@ -151,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0084-largest-rectangle-in-histogram](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0085-maximal-rectangle) |
 | [0739-daily-temperatures](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0739-daily-temperatures) |
+| [0853-car-fleet](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0853-car-fleet) |
 | [0901-online-stock-span](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0901-online-stock-span) |
 | [1793-maximum-score-of-a-good-subarray](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1793-maximum-score-of-a-good-subarray) |
 | [2104-sum-of-subarray-ranges](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2104-sum-of-subarray-ranges) |
@@ -277,6 +280,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0435-non-overlapping-intervals](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0435-non-overlapping-intervals) |
+| [0853-car-fleet](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0853-car-fleet) |
 | [1094-car-pooling](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1094-car-pooling) |
 | [1589-maximum-sum-obtained-of-any-permutation](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1589-maximum-sum-obtained-of-any-permutation) |
 | [1657-determine-if-two-strings-are-close](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1657-determine-if-two-strings-are-close) |
