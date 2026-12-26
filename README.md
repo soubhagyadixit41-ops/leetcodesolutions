@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2352-equal-row-and-column-pairs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2352-equal-row-and-column-pairs) |
 | [2381-shifting-letters-ii](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2381-shifting-letters-ii) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
+| [2976-minimum-cost-to-convert-string-i](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2976-minimum-cost-to-convert-string-i) |
 | [3314-construct-the-minimum-bitwise-array-i](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3314-construct-the-minimum-bitwise-array-i) |
 | [3355-zero-array-transformation-i](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3355-zero-array-transformation-i) |
 | [3381-maximum-subarray-sum-with-length-divisible-by-k](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3381-maximum-subarray-sum-with-length-divisible-by-k) |
@@ -250,6 +251,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2262-total-appeal-of-a-string](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2262-total-appeal-of-a-string) |
 | [2381-shifting-letters-ii](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2381-shifting-letters-ii) |
 | [2390-removing-stars-from-a-string](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2390-removing-stars-from-a-string) |
+| [2976-minimum-cost-to-convert-string-i](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2976-minimum-cost-to-convert-string-i) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Math
 |  |
@@ -356,6 +358,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0399-evaluate-division](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0399-evaluate-division) |
 | [0841-keys-and-rooms](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0841-keys-and-rooms) |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
+| [2976-minimum-cost-to-convert-string-i](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2976-minimum-cost-to-convert-string-i) |
 ## Union-Find
 |  |
 | ------- |
@@ -364,6 +367,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0399-evaluate-division](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0399-evaluate-division) |
+| [2976-minimum-cost-to-convert-string-i](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2976-minimum-cost-to-convert-string-i) |
 ## Bellman–Ford Algorithm
 |  |
 | ------- |
