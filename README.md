@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3381-maximum-subarray-sum-with-length-divisible-by-k](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3381-maximum-subarray-sum-with-length-divisible-by-k) |
 | [3477-fruits-into-baskets-ii](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3477-fruits-into-baskets-ii) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3842-toggle-light-bulbs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3842-toggle-light-bulbs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Queue
 |  |
@@ -208,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 | [3381-maximum-subarray-sum-with-length-divisible-by-k](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3381-maximum-subarray-sum-with-length-divisible-by-k) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3842-toggle-light-bulbs) |
 ## Greedy
 |  |
 | ------- |
@@ -278,6 +280,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1657-determine-if-two-strings-are-close](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1657-determine-if-two-strings-are-close) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1679-max-number-of-k-sum-pairs) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3842-toggle-light-bulbs) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -303,6 +306,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2352-equal-row-and-column-pairs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2352-equal-row-and-column-pairs) |
 | [2390-removing-stars-from-a-string](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2390-removing-stars-from-a-string) |
 | [3477-fruits-into-baskets-ii](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3477-fruits-into-baskets-ii) |
+| [3842-toggle-light-bulbs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3842-toggle-light-bulbs) |
 ## Recursion
 |  |
 | ------- |
