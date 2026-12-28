@@ -123,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0053-maximum-subarray) |
 | [0085-maximal-rectangle](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0085-maximal-rectangle) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0131-palindrome-partitioning](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0131-palindrome-partitioning) |
 | [0152-maximum-product-subarray](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0152-maximum-product-subarray) |
 | [0392-is-subsequence](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0392-is-subsequence) |
@@ -336,6 +337,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Tree
 |  |
 | ------- |
+| [0124-binary-tree-maximum-path-sum](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0437-path-sum-iii](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0437-path-sum-iii) |
 | [0872-leaf-similar-trees](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0872-leaf-similar-trees) |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
@@ -344,6 +346,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0079-word-search](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0079-word-search) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0399-evaluate-division](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0399-evaluate-division) |
 | [0437-path-sum-iii](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0437-path-sum-iii) |
 | [0672-bulb-switcher-ii](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0672-bulb-switcher-ii) |
@@ -355,6 +358,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Tree
 |  |
 | ------- |
+| [0124-binary-tree-maximum-path-sum](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0437-path-sum-iii](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0437-path-sum-iii) |
 | [0872-leaf-similar-trees](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0872-leaf-similar-trees) |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
@@ -371,6 +375,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## DP on Trees
 |  |
 | ------- |
+| [0124-binary-tree-maximum-path-sum](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0124-binary-tree-maximum-path-sum) |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 ## Graph Theory
 |  |
