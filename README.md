@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0399-evaluate-division](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0399-evaluate-division) |
 | [0435-non-overlapping-intervals](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0435-non-overlapping-intervals) |
 | [0485-max-consecutive-ones](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0485-max-consecutive-ones) |
+| [0525-contiguous-array](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0560-subarray-sum-equals-k) |
 | [0739-daily-temperatures](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0853-car-fleet) |
@@ -210,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0037-sudoku-solver](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0037-sudoku-solver) |
 | [0076-minimum-window-substring](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0076-minimum-window-substring) |
 | [0424-longest-repeating-character-replacement](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0424-longest-repeating-character-replacement) |
+| [0525-contiguous-array](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0560-subarray-sum-equals-k) |
 | [0904-fruit-into-baskets](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0930-binary-subarrays-with-sum) |
@@ -308,6 +310,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0525-contiguous-array](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0560-subarray-sum-equals-k) |
 | [0930-binary-subarrays-with-sum](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0930-binary-subarrays-with-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1004-max-consecutive-ones-iii) |
