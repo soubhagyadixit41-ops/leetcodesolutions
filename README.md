@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3477-fruits-into-baskets-ii](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3477-fruits-into-baskets-ii) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3842-toggle-light-bulbs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3842-toggle-light-bulbs) |
+| [3847-find-the-score-difference-in-a-game](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3847-find-the-score-difference-in-a-game) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Queue
@@ -362,6 +363,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2390-removing-stars-from-a-string](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2390-removing-stars-from-a-string) |
 | [3477-fruits-into-baskets-ii](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3477-fruits-into-baskets-ii) |
 | [3842-toggle-light-bulbs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3842-toggle-light-bulbs) |
+| [3847-find-the-score-difference-in-a-game](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3847-find-the-score-difference-in-a-game) |
 ## Recursion
 |  |
 | ------- |
