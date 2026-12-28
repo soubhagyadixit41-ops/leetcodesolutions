@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2215-find-the-difference-of-two-arrays](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2352-equal-row-and-column-pairs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2352-equal-row-and-column-pairs) |
 | [2381-shifting-letters-ii](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2381-shifting-letters-ii) |
+| [2556-disconnect-path-in-a-binary-matrix-by-at-most-one-flip](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2556-disconnect-path-in-a-binary-matrix-by-at-most-one-flip) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 | [2976-minimum-cost-to-convert-string-i](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2976-minimum-cost-to-convert-string-i) |
 | [3314-construct-the-minimum-bitwise-array-i](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3314-construct-the-minimum-bitwise-array-i) |
@@ -142,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [2262-total-appeal-of-a-string](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2262-total-appeal-of-a-string) |
+| [2556-disconnect-path-in-a-binary-matrix-by-at-most-one-flip](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2556-disconnect-path-in-a-binary-matrix-by-at-most-one-flip) |
 | [3393-count-paths-with-the-given-xor-value](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3393-count-paths-with-the-given-xor-value) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Stack
@@ -181,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1074-number-of-submatrices-that-sum-to-target](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1074-number-of-submatrices-that-sum-to-target) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 | [2352-equal-row-and-column-pairs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2352-equal-row-and-column-pairs) |
+| [2556-disconnect-path-in-a-binary-matrix-by-at-most-one-flip](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2556-disconnect-path-in-a-binary-matrix-by-at-most-one-flip) |
 | [3393-count-paths-with-the-given-xor-value](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3393-count-paths-with-the-given-xor-value) |
 ## Enumeration
 |  |
@@ -377,6 +380,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
+| [2556-disconnect-path-in-a-binary-matrix-by-at-most-one-flip](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2556-disconnect-path-in-a-binary-matrix-by-at-most-one-flip) |
 ## Binary Tree
 |  |
 | ------- |
@@ -394,6 +398,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1448-count-good-nodes-in-binary-tree](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1926-nearest-exit-from-entrance-in-maze) |
+| [2556-disconnect-path-in-a-binary-matrix-by-at-most-one-flip](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2556-disconnect-path-in-a-binary-matrix-by-at-most-one-flip) |
 ## DP on Trees
 |  |
 | ------- |
