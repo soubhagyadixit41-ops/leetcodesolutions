@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3842-toggle-light-bulbs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3842-toggle-light-bulbs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Queue
 |  |
 | ------- |
@@ -307,6 +308,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3355-zero-array-transformation-i](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3355-zero-array-transformation-i) |
 | [3381-maximum-subarray-sum-with-length-divisible-by-k](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3381-maximum-subarray-sum-with-length-divisible-by-k) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Li Chao Tree
 |  |
 | ------- |
