@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0992-subarrays-with-k-different-integers](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0992-subarrays-with-k-different-integers) |
 | [1004-max-consecutive-ones-iii](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1004-max-consecutive-ones-iii) |
 | [1031-maximum-sum-of-two-non-overlapping-subarrays](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1031-maximum-sum-of-two-non-overlapping-subarrays) |
+| [1074-number-of-submatrices-that-sum-to-target](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1074-number-of-submatrices-that-sum-to-target) |
 | [1094-car-pooling](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1094-car-pooling) |
 | [1109-corporate-flight-bookings](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1109-corporate-flight-bookings) |
 | [1191-k-concatenation-maximum-sum](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1191-k-concatenation-maximum-sum) |
@@ -177,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0037-sudoku-solver](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0037-sudoku-solver) |
 | [0079-word-search](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0079-word-search) |
 | [0085-maximal-rectangle](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0085-maximal-rectangle) |
+| [1074-number-of-submatrices-that-sum-to-target](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1074-number-of-submatrices-that-sum-to-target) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 | [2352-equal-row-and-column-pairs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2352-equal-row-and-column-pairs) |
 | [3393-count-paths-with-the-given-xor-value](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3393-count-paths-with-the-given-xor-value) |
@@ -221,6 +223,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0930-binary-subarrays-with-sum](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0930-binary-subarrays-with-sum) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0992-subarrays-with-k-different-integers](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0992-subarrays-with-k-different-integers) |
+| [1074-number-of-submatrices-that-sum-to-target](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1074-number-of-submatrices-that-sum-to-target) |
 | [1207-unique-number-of-occurrences](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1207-unique-number-of-occurrences) |
 | [1248-count-number-of-nice-subarrays](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1248-count-number-of-nice-subarrays) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1358-number-of-substrings-containing-all-three-characters) |
@@ -325,6 +328,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0930-binary-subarrays-with-sum](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0930-binary-subarrays-with-sum) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1004-max-consecutive-ones-iii) |
+| [1074-number-of-submatrices-that-sum-to-target](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1074-number-of-submatrices-that-sum-to-target) |
 | [1094-car-pooling](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1094-car-pooling) |
 | [1109-corporate-flight-bookings](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1109-corporate-flight-bookings) |
 | [1248-count-number-of-nice-subarrays](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1248-count-number-of-nice-subarrays) |
