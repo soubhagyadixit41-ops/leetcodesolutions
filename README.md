@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2078-two-furthest-houses-with-different-colors) |
 | [2104-sum-of-subarray-ranges](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2104-sum-of-subarray-ranges) |
+| [2206-divide-array-into-equal-pairs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2206-divide-array-into-equal-pairs) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2352-equal-row-and-column-pairs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2352-equal-row-and-column-pairs) |
 | [2381-shifting-letters-ii](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2381-shifting-letters-ii) |
@@ -181,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0090-subsets-ii](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0090-subsets-ii) |
 | [0260-single-number-iii](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0260-single-number-iii) |
 | [0672-bulb-switcher-ii](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0672-bulb-switcher-ii) |
+| [2206-divide-array-into-equal-pairs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2206-divide-array-into-equal-pairs) |
 | [3314-construct-the-minimum-bitwise-array-i](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3314-construct-the-minimum-bitwise-array-i) |
 ## Design
 |  |
@@ -211,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1657-determine-if-two-strings-are-close](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1657-determine-if-two-strings-are-close) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1935-maximum-number-of-words-you-can-type](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1935-maximum-number-of-words-you-can-type) |
+| [2206-divide-array-into-equal-pairs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2206-divide-array-into-equal-pairs) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2262-total-appeal-of-a-string](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2262-total-appeal-of-a-string) |
 | [2336-smallest-number-in-infinite-set](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2336-smallest-number-in-infinite-set) |
@@ -234,6 +237,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0992-subarrays-with-k-different-integers](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0992-subarrays-with-k-different-integers) |
 | [1657-determine-if-two-strings-are-close](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1657-determine-if-two-strings-are-close) |
+| [2206-divide-array-into-equal-pairs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2206-divide-array-into-equal-pairs) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## String
