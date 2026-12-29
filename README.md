@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3477-fruits-into-baskets-ii](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3477-fruits-into-baskets-ii) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+| [3546-equal-sum-grid-partition-i](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3546-equal-sum-grid-partition-i) |
 | [3634-minimum-removals-to-balance-array](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3634-minimum-removals-to-balance-array) |
 | [3842-toggle-light-bulbs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3842-toggle-light-bulbs) |
 | [3847-find-the-score-difference-in-a-game](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3847-find-the-score-difference-in-a-game) |
@@ -197,9 +198,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2352-equal-row-and-column-pairs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2352-equal-row-and-column-pairs) |
 | [2556-disconnect-path-in-a-binary-matrix-by-at-most-one-flip](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2556-disconnect-path-in-a-binary-matrix-by-at-most-one-flip) |
 | [3393-count-paths-with-the-given-xor-value](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3393-count-paths-with-the-given-xor-value) |
+| [3546-equal-sum-grid-partition-i](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3546-equal-sum-grid-partition-i) |
 ## Enumeration
 |  |
 | ------- |
+| [3546-equal-sum-grid-partition-i](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3546-equal-sum-grid-partition-i) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Bit Manipulation
 |  |
@@ -362,6 +365,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3355-zero-array-transformation-i](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3355-zero-array-transformation-i) |
 | [3381-maximum-subarray-sum-with-length-divisible-by-k](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3381-maximum-subarray-sum-with-length-divisible-by-k) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3546-equal-sum-grid-partition-i](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3546-equal-sum-grid-partition-i) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Li Chao Tree
 |  |
