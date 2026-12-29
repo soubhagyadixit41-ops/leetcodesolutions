@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3477-fruits-into-baskets-ii](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3477-fruits-into-baskets-ii) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+| [3634-minimum-removals-to-balance-array](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3634-minimum-removals-to-balance-array) |
 | [3842-toggle-light-bulbs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3842-toggle-light-bulbs) |
 | [3847-find-the-score-difference-in-a-game](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3847-find-the-score-difference-in-a-game) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
@@ -101,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [3346-maximum-frequency-of-an-element-after-performing-operations-i](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3346-maximum-frequency-of-an-element-after-performing-operations-i) |
+| [3634-minimum-removals-to-balance-array](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3634-minimum-removals-to-balance-array) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -337,6 +339,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1679-max-number-of-k-sum-pairs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1679-max-number-of-k-sum-pairs) |
 | [3346-maximum-frequency-of-an-element-after-performing-operations-i](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3346-maximum-frequency-of-an-element-after-performing-operations-i) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3634-minimum-removals-to-balance-array](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3634-minimum-removals-to-balance-array) |
 | [3842-toggle-light-bulbs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3842-toggle-light-bulbs) |
 ## Prefix Sum
 |  |
@@ -460,6 +463,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1793-maximum-score-of-a-good-subarray](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1793-maximum-score-of-a-good-subarray) |
 | [3346-maximum-frequency-of-an-element-after-performing-operations-i](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3346-maximum-frequency-of-an-element-after-performing-operations-i) |
 | [3477-fruits-into-baskets-ii](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3477-fruits-into-baskets-ii) |
+| [3634-minimum-removals-to-balance-array](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3634-minimum-removals-to-balance-array) |
 ## Interactive
 |  |
 | ------- |
