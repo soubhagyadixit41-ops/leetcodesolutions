@@ -94,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0992-subarrays-with-k-different-integers](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0992-subarrays-with-k-different-integers) |
 | [1004-max-consecutive-ones-iii](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1004-max-consecutive-ones-iii) |
 | [1031-maximum-sum-of-two-non-overlapping-subarrays](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1031-maximum-sum-of-two-non-overlapping-subarrays) |
+| [1156-swap-for-longest-repeated-character-substring](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1156-swap-for-longest-repeated-character-substring) |
 | [1248-count-number-of-nice-subarrays](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1248-count-number-of-nice-subarrays) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
@@ -235,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0974-subarray-sums-divisible-by-k](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0992-subarrays-with-k-different-integers](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0992-subarrays-with-k-different-integers) |
 | [1074-number-of-submatrices-that-sum-to-target](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1074-number-of-submatrices-that-sum-to-target) |
+| [1156-swap-for-longest-repeated-character-substring](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1156-swap-for-longest-repeated-character-substring) |
 | [1207-unique-number-of-occurrences](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1207-unique-number-of-occurrences) |
 | [1248-count-number-of-nice-subarrays](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1248-count-number-of-nice-subarrays) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1358-number-of-substrings-containing-all-three-characters) |
@@ -286,6 +288,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0649-dota2-senate](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0649-dota2-senate) |
 | [0844-backspace-string-compare](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0844-backspace-string-compare) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1071-greatest-common-divisor-of-strings) |
+| [1156-swap-for-longest-repeated-character-substring](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1156-swap-for-longest-repeated-character-substring) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1657-determine-if-two-strings-are-close](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1657-determine-if-two-strings-are-close) |
 | [1768-merge-strings-alternately](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1768-merge-strings-alternately) |
