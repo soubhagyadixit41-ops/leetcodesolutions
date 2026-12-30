@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3805-count-caesar-cipher-pairs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3805-count-caesar-cipher-pairs) |
 | [3842-toggle-light-bulbs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3842-toggle-light-bulbs) |
 | [3847-find-the-score-difference-in-a-game](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3847-find-the-score-difference-in-a-game) |
+| [3862-find-the-smallest-balanced-index](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3862-find-the-smallest-balanced-index) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Queue
@@ -378,6 +379,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3381-maximum-subarray-sum-with-length-divisible-by-k](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3381-maximum-subarray-sum-with-length-divisible-by-k) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3546-equal-sum-grid-partition-i](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3546-equal-sum-grid-partition-i) |
+| [3862-find-the-smallest-balanced-index](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3862-find-the-smallest-balanced-index) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Li Chao Tree
 |  |
