@@ -319,6 +319,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3210-find-the-encrypted-string](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3210-find-the-encrypted-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3805-count-caesar-cipher-pairs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3805-count-caesar-cipher-pairs) |
+| [3922-minimum-flips-to-make-binary-string-coherent](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3922-minimum-flips-to-make-binary-string-coherent) |
 ## Math
 |  |
 | ------- |
