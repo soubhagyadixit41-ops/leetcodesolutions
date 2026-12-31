@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0739-daily-temperatures](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0853-car-fleet) |
 | [0904-fruit-into-baskets](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0904-fruit-into-baskets) |
+| [0912-sort-an-array](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0912-sort-an-array) |
 | [0918-maximum-sum-circular-subarray](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0918-maximum-sum-circular-subarray) |
 | [0930-binary-subarrays-with-sum](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0930-binary-subarrays-with-sum) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0974-subarray-sums-divisible-by-k) |
@@ -113,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0239-sliding-window-maximum) |
+| [0912-sort-an-array](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0912-sort-an-array) |
 | [1094-car-pooling](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1094-car-pooling) |
 | [1776-car-fleet-ii](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1776-car-fleet-ii) |
 | [2336-smallest-number-in-infinite-set](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2336-smallest-number-in-infinite-set) |
@@ -352,6 +354,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0435-non-overlapping-intervals](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0435-non-overlapping-intervals) |
 | [0475-heaters](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0475-heaters) |
 | [0853-car-fleet](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0853-car-fleet) |
+| [0912-sort-an-array](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0912-sort-an-array) |
 | [1094-car-pooling](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1094-car-pooling) |
 | [1589-maximum-sum-obtained-of-any-permutation](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1589-maximum-sum-obtained-of-any-permutation) |
 | [1657-determine-if-two-strings-are-close](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1657-determine-if-two-strings-are-close) |
@@ -511,6 +514,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0053-maximum-subarray) |
+| [0912-sort-an-array](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0912-sort-an-array) |
 | [0918-maximum-sum-circular-subarray](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0918-maximum-sum-circular-subarray) |
 ## Cartesian Tree
 |  |
@@ -562,4 +566,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3896-minimum-operations-to-transform-array-into-alternating-prime](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3896-minimum-operations-to-transform-array-into-alternating-prime) |
+## Merge Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0912-sort-an-array) |
+## Bucket Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0912-sort-an-array) |
+## Radix Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0912-sort-an-array) |
+## Counting Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0912-sort-an-array) |
 <!---LeetCode Topics End-->
