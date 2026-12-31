@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0435-non-overlapping-intervals](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0435-non-overlapping-intervals) |
 | [0475-heaters](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0475-heaters) |
 | [0485-max-consecutive-ones](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0485-max-consecutive-ones) |
+| [0493-reverse-pairs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0493-reverse-pairs) |
 | [0523-continuous-subarray-sum](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0560-subarray-sum-equals-k) |
@@ -488,6 +489,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0315-count-of-smaller-numbers-after-self](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0374-guess-number-higher-or-lower](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0374-guess-number-higher-or-lower) |
 | [0475-heaters](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0475-heaters) |
+| [0493-reverse-pairs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0493-reverse-pairs) |
 | [1004-max-consecutive-ones-iii](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1004-max-consecutive-ones-iii) |
 | [1793-maximum-score-of-a-good-subarray](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1793-maximum-score-of-a-good-subarray) |
 | [3346-maximum-frequency-of-an-element-after-performing-operations-i](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3346-maximum-frequency-of-an-element-after-performing-operations-i) |
@@ -503,6 +505,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0315-count-of-smaller-numbers-after-self) |
+| [0493-reverse-pairs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0493-reverse-pairs) |
 | [2336-smallest-number-in-infinite-set](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2336-smallest-number-in-infinite-set) |
 | [3477-fruits-into-baskets-ii](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3477-fruits-into-baskets-ii) |
 ## Memoization
@@ -513,12 +516,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0315-count-of-smaller-numbers-after-self) |
+| [0493-reverse-pairs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0493-reverse-pairs) |
 | [3477-fruits-into-baskets-ii](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3477-fruits-into-baskets-ii) |
 ## Divide and Conquer
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0053-maximum-subarray) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0315-count-of-smaller-numbers-after-self) |
+| [0493-reverse-pairs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0493-reverse-pairs) |
 | [0912-sort-an-array](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0912-sort-an-array) |
 | [0918-maximum-sum-circular-subarray](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0918-maximum-sum-circular-subarray) |
 ## Cartesian Tree
@@ -575,6 +580,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0315-count-of-smaller-numbers-after-self) |
+| [0493-reverse-pairs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0493-reverse-pairs) |
 | [0912-sort-an-array](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0912-sort-an-array) |
 ## Bucket Sort
 |  |
@@ -592,8 +598,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0315-count-of-smaller-numbers-after-self) |
+| [0493-reverse-pairs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0493-reverse-pairs) |
 ## Treap
 |  |
 | ------- |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0315-count-of-smaller-numbers-after-self) |
+| [0493-reverse-pairs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0493-reverse-pairs) |
 <!---LeetCode Topics End-->
