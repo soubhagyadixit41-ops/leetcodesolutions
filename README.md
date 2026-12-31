@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0918-maximum-sum-circular-subarray](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0918-maximum-sum-circular-subarray) |
 | [0930-binary-subarrays-with-sum](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0930-binary-subarrays-with-sum) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0974-subarray-sums-divisible-by-k) |
+| [0989-add-to-array-form-of-integer](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0989-add-to-array-form-of-integer) |
 | [0992-subarrays-with-k-different-integers](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0992-subarrays-with-k-different-integers) |
 | [1004-max-consecutive-ones-iii](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1004-max-consecutive-ones-iii) |
 | [1031-maximum-sum-of-two-non-overlapping-subarrays](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1031-maximum-sum-of-two-non-overlapping-subarrays) |
@@ -334,6 +335,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0319-bulb-switcher](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0319-bulb-switcher) |
 | [0523-continuous-subarray-sum](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0523-continuous-subarray-sum) |
 | [0672-bulb-switcher-ii](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0672-bulb-switcher-ii) |
+| [0989-add-to-array-form-of-integer](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0989-add-to-array-form-of-integer) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1137-n-th-tribonacci-number](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1137-n-th-tribonacci-number) |
 | [1248-count-number-of-nice-subarrays](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1248-count-number-of-nice-subarrays) |
