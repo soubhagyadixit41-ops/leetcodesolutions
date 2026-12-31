@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0260-single-number-iii](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0260-single-number-iii) |
 | [0283-move-zeroes](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0283-move-zeroes) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0315-count-of-smaller-numbers-after-self) |
+| [0327-count-of-range-sum](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0327-count-of-range-sum) |
 | [0334-increasing-triplet-subsequence](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0334-increasing-triplet-subsequence) |
 | [0399-evaluate-division](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0399-evaluate-division) |
 | [0435-non-overlapping-intervals](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0435-non-overlapping-intervals) |
@@ -487,6 +488,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0315-count-of-smaller-numbers-after-self) |
+| [0327-count-of-range-sum](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0327-count-of-range-sum) |
 | [0374-guess-number-higher-or-lower](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0374-guess-number-higher-or-lower) |
 | [0475-heaters](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0475-heaters) |
 | [0493-reverse-pairs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0493-reverse-pairs) |
@@ -505,6 +507,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0315-count-of-smaller-numbers-after-self) |
+| [0327-count-of-range-sum](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0327-count-of-range-sum) |
 | [0493-reverse-pairs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0493-reverse-pairs) |
 | [2336-smallest-number-in-infinite-set](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2336-smallest-number-in-infinite-set) |
 | [3477-fruits-into-baskets-ii](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3477-fruits-into-baskets-ii) |
@@ -516,6 +519,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0315-count-of-smaller-numbers-after-self) |
+| [0327-count-of-range-sum](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0327-count-of-range-sum) |
 | [0493-reverse-pairs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0493-reverse-pairs) |
 | [3477-fruits-into-baskets-ii](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3477-fruits-into-baskets-ii) |
 ## Divide and Conquer
@@ -523,6 +527,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0053-maximum-subarray) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0315-count-of-smaller-numbers-after-self) |
+| [0327-count-of-range-sum](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0327-count-of-range-sum) |
 | [0493-reverse-pairs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0493-reverse-pairs) |
 | [0912-sort-an-array](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0912-sort-an-array) |
 | [0918-maximum-sum-circular-subarray](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0918-maximum-sum-circular-subarray) |
@@ -580,6 +585,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0315-count-of-smaller-numbers-after-self) |
+| [0327-count-of-range-sum](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0327-count-of-range-sum) |
 | [0493-reverse-pairs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0493-reverse-pairs) |
 | [0912-sort-an-array](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0912-sort-an-array) |
 ## Bucket Sort
@@ -598,10 +604,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0315-count-of-smaller-numbers-after-self) |
+| [0327-count-of-range-sum](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0327-count-of-range-sum) |
 | [0493-reverse-pairs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0493-reverse-pairs) |
 ## Treap
 |  |
 | ------- |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0315-count-of-smaller-numbers-after-self) |
+| [0327-count-of-range-sum](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0327-count-of-range-sum) |
 | [0493-reverse-pairs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0493-reverse-pairs) |
 <!---LeetCode Topics End-->
