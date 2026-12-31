@@ -458,6 +458,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0399-evaluate-division](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0399-evaluate-division) |
 | [0841-keys-and-rooms](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0841-keys-and-rooms) |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
+| [1791-find-center-of-star-graph](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1791-find-center-of-star-graph) |
 | [2976-minimum-cost-to-convert-string-i](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2976-minimum-cost-to-convert-string-i) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Union-Find
