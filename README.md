@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2215-find-the-difference-of-two-arrays](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2352-equal-row-and-column-pairs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2352-equal-row-and-column-pairs) |
 | [2381-shifting-letters-ii](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2381-shifting-letters-ii) |
+| [2426-number-of-pairs-satisfying-inequality](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2426-number-of-pairs-satisfying-inequality) |
 | [2556-disconnect-path-in-a-binary-matrix-by-at-most-one-flip](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2556-disconnect-path-in-a-binary-matrix-by-at-most-one-flip) |
 | [2870-minimum-number-of-operations-to-make-array-empty](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2870-minimum-number-of-operations-to-make-array-empty) |
 | [2976-minimum-cost-to-convert-string-i](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2976-minimum-cost-to-convert-string-i) |
@@ -494,6 +495,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0493-reverse-pairs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0493-reverse-pairs) |
 | [1004-max-consecutive-ones-iii](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1004-max-consecutive-ones-iii) |
 | [1793-maximum-score-of-a-good-subarray](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1793-maximum-score-of-a-good-subarray) |
+| [2426-number-of-pairs-satisfying-inequality](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2426-number-of-pairs-satisfying-inequality) |
 | [3346-maximum-frequency-of-an-element-after-performing-operations-i](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3346-maximum-frequency-of-an-element-after-performing-operations-i) |
 | [3356-zero-array-transformation-ii](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3356-zero-array-transformation-ii) |
 | [3477-fruits-into-baskets-ii](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3477-fruits-into-baskets-ii) |
@@ -510,6 +512,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0327-count-of-range-sum](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0327-count-of-range-sum) |
 | [0493-reverse-pairs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0493-reverse-pairs) |
 | [2336-smallest-number-in-infinite-set](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2336-smallest-number-in-infinite-set) |
+| [2426-number-of-pairs-satisfying-inequality](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2426-number-of-pairs-satisfying-inequality) |
 | [3477-fruits-into-baskets-ii](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3477-fruits-into-baskets-ii) |
 ## Memoization
 |  |
@@ -521,6 +524,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0315-count-of-smaller-numbers-after-self](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0327-count-of-range-sum](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0327-count-of-range-sum) |
 | [0493-reverse-pairs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0493-reverse-pairs) |
+| [2426-number-of-pairs-satisfying-inequality](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2426-number-of-pairs-satisfying-inequality) |
 | [3477-fruits-into-baskets-ii](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/3477-fruits-into-baskets-ii) |
 ## Divide and Conquer
 |  |
@@ -531,6 +535,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0493-reverse-pairs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0493-reverse-pairs) |
 | [0912-sort-an-array](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0912-sort-an-array) |
 | [0918-maximum-sum-circular-subarray](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0918-maximum-sum-circular-subarray) |
+| [2426-number-of-pairs-satisfying-inequality](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2426-number-of-pairs-satisfying-inequality) |
 ## Cartesian Tree
 |  |
 | ------- |
@@ -588,6 +593,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0327-count-of-range-sum](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0327-count-of-range-sum) |
 | [0493-reverse-pairs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0493-reverse-pairs) |
 | [0912-sort-an-array](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0912-sort-an-array) |
+| [2426-number-of-pairs-satisfying-inequality](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2426-number-of-pairs-satisfying-inequality) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -606,6 +612,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0315-count-of-smaller-numbers-after-self](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0327-count-of-range-sum](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0327-count-of-range-sum) |
 | [0493-reverse-pairs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0493-reverse-pairs) |
+| [2426-number-of-pairs-satisfying-inequality](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2426-number-of-pairs-satisfying-inequality) |
 ## Treap
 |  |
 | ------- |
