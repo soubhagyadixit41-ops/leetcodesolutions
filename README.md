@@ -490,6 +490,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0278-first-bad-version) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0327-count-of-range-sum](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0327-count-of-range-sum) |
 | [0374-guess-number-higher-or-lower](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0374-guess-number-higher-or-lower) |
@@ -506,6 +507,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Interactive
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0374-guess-number-higher-or-lower) |
 ## Ordered Set
 |  |
