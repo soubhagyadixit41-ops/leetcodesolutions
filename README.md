@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0053-maximum-subarray) |
 | [0057-insert-interval](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0057-insert-interval) |
+| [0075-sort-colors](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0079-word-search) |
 | [0084-largest-rectangle-in-histogram](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0084-largest-rectangle-in-histogram) |
@@ -137,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0042-trapping-rain-water) |
+| [0075-sort-colors](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0075-sort-colors) |
 | [0283-move-zeroes](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0283-move-zeroes) |
 | [0345-reverse-vowels-of-a-string](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0392-is-subsequence) |
@@ -357,6 +359,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0075-sort-colors) |
 | [0435-non-overlapping-intervals](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0435-non-overlapping-intervals) |
 | [0475-heaters](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0475-heaters) |
 | [0853-car-fleet](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0853-car-fleet) |
@@ -623,4 +626,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0315-count-of-smaller-numbers-after-self](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0327-count-of-range-sum](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0327-count-of-range-sum) |
 | [0493-reverse-pairs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0493-reverse-pairs) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
