@@ -2,35 +2,35 @@ class Solution {
 public:
     string minWindow(string s, string t) {
         unordered_map<char,int>mpp;
-        int n = s.size();
         for(char ch : t){
             mpp[ch]++;
         }
-        int m = mpp.size();
-
-        int l = 0 , r = 0 , maxlen = 1e9 , cnt = 0;
-        int st = -1;
+        int l = 0 ,r = 0 ,mini = 1e9;
+        int idx = -1;
+        int k = mpp.size();
+        int cnt = 0;
+        int n = s.size();
         while(r<n){
             mpp[s[r]]--;
             if(mpp[s[r]] == 0){
                 cnt++;
-            }
-            while(cnt == m && l<=r){
-                if(maxlen > r-l+1){
-                    maxlen = r-l+1;
-                    st = l;
+            }  
+            while(cnt == k && l <= r){
+                if(r-l+1<mini){
+                    mini = r-l+1;
+                    idx = l;
                 }
                 mpp[s[l]]++;
-                if(mpp[s[l]] > 0){
+                if(mpp[s[l]]>0){
                     cnt--;
-                }
+                } 
                 l++;
             }
             r++;
         }
-        if(st == -1){
+        if(idx == -1){
             return "";
         }
-        else return s.substr(st,maxlen);
+        else return s.substr(idx,mini);
     }
 };
