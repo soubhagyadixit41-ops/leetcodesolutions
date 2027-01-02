@@ -266,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1590-make-sum-divisible-by-p](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1590-make-sum-divisible-by-p) |
 | [1657-determine-if-two-strings-are-close](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1657-determine-if-two-strings-are-close) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1679-max-number-of-k-sum-pairs) |
+| [1796-second-largest-digit-in-a-string](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [1935-maximum-number-of-words-you-can-type](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1935-maximum-number-of-words-you-can-type) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2062-count-vowel-substrings-of-a-string](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2062-count-vowel-substrings-of-a-string) |
@@ -319,6 +320,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1657-determine-if-two-strings-are-close](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1657-determine-if-two-strings-are-close) |
 | [1768-merge-strings-alternately](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1768-merge-strings-alternately) |
+| [1796-second-largest-digit-in-a-string](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [1935-maximum-number-of-words-you-can-type](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1935-maximum-number-of-words-you-can-type) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/soubhagyadixit41-ops/leetcodesolutions/tree/master/2053-kth-distinct-string-in-an-array) |
